@@ -1,0 +1,38 @@
+# tools/ci/mac_push.sh pushes a commit holding this, mac.sh, the plugin
+# scripts and the Linux-built .app to ci/mac-dawthing on GitHub; this runs it
+# on a real Apple Silicon Mac and pushes what it saw, and the .dmg, to
+# ci-results/mac-dawthing, read back over plain git.
+name: dawthing-mac
+on:
+  push:
+    branches: ["ci/mac-dawthing**"]
+permissions:
+  contents: write
+jobs:
+  mac:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Plugins, checks and the dmg
+        id: run
+        continue-on-error: true
+        timeout-minutes: 35
+        shell: bash
+        run: bash mac.sh
+      - name: Publish what it saw
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          branch="ci-results/${GITHUB_REF_NAME#ci/}"
+          cd ci-out
+          git init -q -b results
+          git add -A
+          git -c user.email=ci@dawthing -c user.name=mac-ci commit -qm "mac run of ${GITHUB_SHA}"
+          git push -qf "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "HEAD:refs/heads/$branch"
+      - name: Fail if it failed
+        if: steps.run.outcome != 'success'
+        run: exit 1
