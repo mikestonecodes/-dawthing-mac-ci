@@ -1,0 +1,9 @@
+dawthing 1 bpm 128.000 chan 9 sound 9
+chan 0 3 0 0 0 0.000 0.000 0 0 0.000 0 Master
+chan 1 0 0 1 1 -9.000 0.000 0 0 0.000 0 Kick
+clap 1 1 michaelwillis.dragonfly.room - -
+lane 1 1
+sound 1 1 0 0 0.0000 0.0000 0.0000 0.0000 100.0000 0.0000 0.0000 0.0000 47.0000 30.0000 42.0000 430.0000 40.0000 6.0000 Kick
+timeline 1 rate 128/15 next 120
+track 1 audio 0 0 0 0 Kick
+clip 6 1 audio 0 468750 0 708000 0 0 0.00 0.000 1 0 0 1 Kick

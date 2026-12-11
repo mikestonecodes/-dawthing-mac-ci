@@ -1,0 +1,55 @@
+mac_plugins: Surge XT: fetching surge-xt-macos-1.3.4-pluginsonly.zip
+mac_plugins: landed Surge XT.clap (1.3.4, x86_64 arm64, bundle signature does not verify)
+mac_plugins: landed Surge XT Effects.clap (1.3.4, x86_64 arm64, bundle signature does not verify)
+mac_plugins: Dexed: fetching Dexed-1.1.1-macOS.zip
+mac_plugins: landed Dexed.clap (1.1.1, x86_64 arm64, bundle signature does not verify)
+mac_plugins: ChowTape: fetching ChowTapeModel-Mac-2.11.4.dmg
+mac_plugins: landed CHOWTapeModel.clap (2.11.4, x86_64 arm64, Developer ID Application: Jatin Chowdhury (46MK76T24B))
+mac_plugins: Dragonfly Reverb: fetching dragonfly-reverb-3.2.10-macos-universal.dmg
+mac_plugins: note: DragonflyEarlyReflections.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyEarlyReflections.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSUnderlyingError=0x600000b24870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: note: DragonflyHallReverb.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyHallReverb.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600002448870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: note: DragonflyPlateReverb.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyPlateReverb.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSUnderlyingError=0x60000240c870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: note: DragonflyRoomReverb.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyRoomReverb.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600000488870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: OB-Xf: fetching ob-xf-macOS-v1.0.3.dmg
+mac_plugins: landed OB-Xf.clap (1.0.3, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: Six Sines: fetching six-sines-macOS-2026-07-20-18ecb36.dmg
+mac_plugins: landed Six Sines.clap (1.2.0, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: Odin 2: fetching Odin2.4.1MacInstaller.pkg
+mac_plugins: landed Odin2.clap (?, x86_64 arm64, bundle signature does not verify)
+mac_plugins: Monique: fetching moniquemonosynth-macOS-2024-08-07-df7d339.dmg
+mac_plugins: landed MoniqueMonosynth.clap (1.2, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: JC303: fetching jc303-0.14.1-macos_universal-plugins.zip
+mac_plugins: landed JC303.clap (0.14.1, x86_64 arm64, ad-hoc signed)
+mac_plugins: Airwindows Consolidated: fetching airwindows-consolidated-macOS-2026-12-06-d5f0b93.dmg
+curl: (56) The requested URL returned error: 404
+mac_plugins: note: Airwindows Consolidated: pinned asset gone, used airwindows-consolidated-macOS-2026-12-10-3c4eaec.dmg (a different build from vendor/clap's)
+mac_plugins: landed Airwindows Consolidated.clap (1.2026.345, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: TAL-Reverb-4: fetching TAL-Reverb-4-installer_macos.zip
+mac_plugins: landed TAL-Reverb-4.clap (4.0.4, x86_64 arm64, Developer ID Application: TAL Software GmbH (R698KVK4M4))
+
+mac_plugins: 15 landed in /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP:
+  Surge XT.clap  1.3.4  [x86_64 arm64]  bundle signature does not verify
+  Surge XT Effects.clap  1.3.4  [x86_64 arm64]  bundle signature does not verify
+  Dexed.clap  1.1.1  [x86_64 arm64]  bundle signature does not verify
+  CHOWTapeModel.clap  2.11.4  [x86_64 arm64]  Developer ID Application: Jatin Chowdhury (46MK76T24B)
+  DragonflyEarlyReflections.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSUnderlyingError=0x600000b24870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  DragonflyHallReverb.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600002448870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  DragonflyPlateReverb.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSUnderlyingError=0x60000240c870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  DragonflyRoomReverb.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600000488870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  OB-Xf.clap  1.0.3  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  Six Sines.clap  1.2.0  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  Odin2.clap  ?  [x86_64 arm64]  bundle signature does not verify
+  MoniqueMonosynth.clap  1.2  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  JC303.clap  0.14.1  [x86_64 arm64]  ad-hoc signed
+  Airwindows Consolidated.clap  1.2026.345  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  TAL-Reverb-4.clap  4.0.4  [x86_64 arm64]  Developer ID Application: TAL Software GmbH (R698KVK4M4)
+mac_plugins: notes:
+  DragonflyEarlyReflections.clap: could not read its architectures; kept
+  DragonflyHallReverb.clap: could not read its architectures; kept
+  DragonflyPlateReverb.clap: could not read its architectures; kept
+  DragonflyRoomReverb.clap: could not read its architectures; kept
+  Airwindows Consolidated: pinned asset gone, used airwindows-consolidated-macOS-2026-12-10-3c4eaec.dmg (a different build from vendor/clap's)

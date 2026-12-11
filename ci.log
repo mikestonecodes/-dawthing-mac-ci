@@ -1,0 +1,230 @@
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+arm64
+/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/MacOS/dawthing:
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.0.0)
+mac_plugins: Surge XT: fetching surge-xt-macos-1.3.4-pluginsonly.zip
+mac_plugins: landed Surge XT.clap (1.3.4, x86_64 arm64, bundle signature does not verify)
+mac_plugins: landed Surge XT Effects.clap (1.3.4, x86_64 arm64, bundle signature does not verify)
+mac_plugins: Dexed: fetching Dexed-1.1.1-macOS.zip
+mac_plugins: landed Dexed.clap (1.1.1, x86_64 arm64, bundle signature does not verify)
+mac_plugins: ChowTape: fetching ChowTapeModel-Mac-2.11.4.dmg
+mac_plugins: landed CHOWTapeModel.clap (2.11.4, x86_64 arm64, Developer ID Application: Jatin Chowdhury (46MK76T24B))
+mac_plugins: Dragonfly Reverb: fetching dragonfly-reverb-3.2.10-macos-universal.dmg
+mac_plugins: note: DragonflyEarlyReflections.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyEarlyReflections.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSUnderlyingError=0x600000b24870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: note: DragonflyHallReverb.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyHallReverb.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600002448870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: note: DragonflyPlateReverb.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyPlateReverb.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSUnderlyingError=0x60000240c870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: note: DragonflyRoomReverb.clap: could not read its architectures; kept
+mac_plugins: landed DragonflyRoomReverb.clap (/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600000488870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}}), ?, bundle signature does not verify)
+mac_plugins: OB-Xf: fetching ob-xf-macOS-v1.0.3.dmg
+mac_plugins: landed OB-Xf.clap (1.0.3, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: Six Sines: fetching six-sines-macOS-2026-07-20-18ecb36.dmg
+mac_plugins: landed Six Sines.clap (1.2.0, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: Odin 2: fetching Odin2.4.1MacInstaller.pkg
+mac_plugins: landed Odin2.clap (?, x86_64 arm64, bundle signature does not verify)
+mac_plugins: Monique: fetching moniquemonosynth-macOS-2024-08-07-df7d339.dmg
+mac_plugins: landed MoniqueMonosynth.clap (1.2, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: JC303: fetching jc303-0.14.1-macos_universal-plugins.zip
+mac_plugins: landed JC303.clap (0.14.1, x86_64 arm64, ad-hoc signed)
+mac_plugins: Airwindows Consolidated: fetching airwindows-consolidated-macOS-2026-12-06-d5f0b93.dmg
+curl: (56) The requested URL returned error: 404
+mac_plugins: note: Airwindows Consolidated: pinned asset gone, used airwindows-consolidated-macOS-2026-12-10-3c4eaec.dmg (a different build from vendor/clap's)
+mac_plugins: landed Airwindows Consolidated.clap (1.2026.345, x86_64 arm64, Developer ID Application: Paul Walker (547U7G7MZC))
+mac_plugins: TAL-Reverb-4: fetching TAL-Reverb-4-installer_macos.zip
+mac_plugins: landed TAL-Reverb-4.clap (4.0.4, x86_64 arm64, Developer ID Application: TAL Software GmbH (R698KVK4M4))
+
+mac_plugins: 15 landed in /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP:
+  Surge XT.clap  1.3.4  [x86_64 arm64]  bundle signature does not verify
+  Surge XT Effects.clap  1.3.4  [x86_64 arm64]  bundle signature does not verify
+  Dexed.clap  1.1.1  [x86_64 arm64]  bundle signature does not verify
+  CHOWTapeModel.clap  2.11.4  [x86_64 arm64]  Developer ID Application: Jatin Chowdhury (46MK76T24B)
+  DragonflyEarlyReflections.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/Info.plist, NSUnderlyingError=0x600000b24870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  DragonflyHallReverb.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600002448870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  DragonflyPlateReverb.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/Info.plist, NSUnderlyingError=0x60000240c870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  DragonflyRoomReverb.clap  /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist: file does not exist or is not readable or is not a regular file (Error Domain=NSCocoaErrorDomain Code=260 "The file “Info.plist” couldn’t be opened because there is no such file." UserInfo={NSFilePath=/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSURL=file:///Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/Info.plist, NSUnderlyingError=0x600000488870 {Error Domain=NSPOSIXErrorDomain Code=2 "No such file or directory"}})  [?]  bundle signature does not verify
+  OB-Xf.clap  1.0.3  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  Six Sines.clap  1.2.0  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  Odin2.clap  ?  [x86_64 arm64]  bundle signature does not verify
+  MoniqueMonosynth.clap  1.2  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  JC303.clap  0.14.1  [x86_64 arm64]  ad-hoc signed
+  Airwindows Consolidated.clap  1.2026.345  [x86_64 arm64]  Developer ID Application: Paul Walker (547U7G7MZC)
+  TAL-Reverb-4.clap  4.0.4  [x86_64 arm64]  Developer ID Application: TAL Software GmbH (R698KVK4M4)
+mac_plugins: notes:
+  DragonflyEarlyReflections.clap: could not read its architectures; kept
+  DragonflyHallReverb.clap: could not read its architectures; kept
+  DragonflyPlateReverb.clap: could not read its architectures; kept
+  DragonflyRoomReverb.clap: could not read its architectures; kept
+  Airwindows Consolidated: pinned asset gone, used airwindows-consolidated-macOS-2026-12-10-3c4eaec.dmg (a different build from vendor/clap's)
+total 0
+drwxr-xr-x  17 runner  staff  544 Dec 11 17:01 .
+drwxr-xr-x   3 runner  staff   96 Dec 11  2026 ..
+drwxr-xr-x   3 runner  staff   96 Dec 10 20:02 Airwindows Consolidated.clap
+drwxr-xr-x   3 runner  staff   96 Nov  4  2023 CHOWTapeModel.clap
+drwxr-xr-x   3 runner  staff   96 Nov 27 03:55 Dexed.clap
+drwxr-xr-x   3 runner  staff   96 Apr 23  2023 DragonflyEarlyReflections.clap
+drwxr-xr-x   3 runner  staff   96 Apr 23  2023 DragonflyHallReverb.clap
+drwxr-xr-x   3 runner  staff   96 Apr 23  2023 DragonflyPlateReverb.clap
+drwxr-xr-x   3 runner  staff   96 Apr 23  2023 DragonflyRoomReverb.clap
+drwxr-xr-x   3 runner  staff   96 Nov 24 09:40 JC303.clap
+drwxr-xr-x   3 runner  staff   96 Aug  7  2024 MoniqueMonosynth.clap
+drwxr-xr-x   3 runner  staff   96 Mar 27  2026 OB-Xf.clap
+drwxr-xr-x   3 runner  staff   96 May 30  2025 Odin2.clap
+drwxr-xr-x   3 runner  staff   96 Jul 20 21:10 Six Sines.clap
+drwxr-xr-x   3 runner  staff   96 Aug 11  2024 Surge XT Effects.clap
+drwxr-xr-x   3 runner  staff   96 Aug 11  2024 Surge XT.clap
+drwxr-xr-x   3 runner  admin   96 Jul 20  2023 TAL-Reverb-4.clap
+/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app: replacing existing signature
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/TAL-Reverb-4.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/TAL-Reverb-4.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/JC303.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/JC303.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Dexed.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Dexed.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Surge XT.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Surge XT.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Surge XT Effects.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Surge XT Effects.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Odin2.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Odin2.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/MoniqueMonosynth.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/MoniqueMonosynth.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/OB-Xf.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/OB-Xf.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Airwindows Consolidated.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Airwindows Consolidated.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Six Sines.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/Six Sines.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/CHOWTapeModel.clap
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/CHOWTapeModel.clap
+--prepared:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/Frameworks/libMoltenVK.dylib
+--validated:/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/Frameworks/libMoltenVK.dylib
+/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app: valid on disk
+/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app: satisfies its Designated Requirement
+codesign: valid
+mac_formats: Dexed.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: Surge XT Effects.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: Surge XT.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: TAL-Reverb-4.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: TAL-Reverb-4.vst -> /Users/runner/Library/Audio/Plug-Ins/VST
+mac_formats: Dexed.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+mac_formats: Surge XT Effects.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+mac_formats: Surge XT.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+mac_formats: TAL-Reverb-4.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+aufx SFXT VmbA  -  Surge Synth Team: Surge XT Effects
+aufx bpas appl  -  Apple: AUBandpass
+aufx dcmp appl  -  Apple: AUDynamicsProcessor
+aufx dely appl  -  Apple: AUDelay
+aufx dist appl  -  Apple: AUDistortion
+aufx filt appl  -  Apple: AUFilter
+aufx greq appl  -  Apple: AUGraphicEQ
+aufx hpas appl  -  Apple: AUHipass
+aufx hshf appl  -  Apple: AUHighShelfFilter
+aufx lmtr appl  -  Apple: AUPeakLimiter
+aufx lpas appl  -  Apple: AULowpass
+aufx lshf appl  -  Apple: AULowShelfFilter
+aufx mcmp appl  -  Apple: AUMultibandCompressor
+aufx mrev appl  -  Apple: AUMatrixReverb
+aufx nbeq appl  -  Apple: AUNBandEQ
+aufx nsnd appl  -  Apple: AUNetSend
+aufx nutp appl  -  Apple: AUNewPitch
+aufx pmeq appl  -  Apple: AUParametricEQ
+aufx raac appl  -  Apple: AURoundTripAAC
+aufx reV4 TOGU  -  TAL-Togu Audio Line: TAL Reverb 4 Plugin
+aufx rogr appl  -  Apple: AURogerBeep
+aufx rvb2 appl  -  Apple: AUReverb2
+aufx sdly appl  -  Apple: AUSampleDelay
+aufx tmpt appl  -  Apple: AUPitch
+aufx vois appl  -  Apple: AUSoundIsolation
+aumu Dexd DGSB  -  Digital Suburban: Dexed     _                   _ 
+aumu SgXT VmbA  -  Surge Synth Team: Surge XT
+aumu dls  appl  -  Apple: DLSMusicDevice
+aumu msyn appl  -  Apple: AUMIDISynth
+aumu samp appl  -  Apple: AUSampler
+ok   org.surge-synth-team.surge-xt: peak -7.5 dBFS
+ok   com.digital-suburban.dexed: peak -17.6 dBFS
+ok   org.surge-synth-team.OB-Xf: peak -18.0 dBFS
+ok   org.baconpaul.six-sines: peak -11.4 dBFS
+ok   com.thewavewarden.odin2: peak -7.1 dBFS
+ok   org.surge-synth-team.monique-monosynth: peak -4.1 dBFS
+ok   co.midilab.JC303: peak -10.2 dBFS
+ok   org.surge-synth-team.surge-xt-fx: peak -10.6 dBFS
+ok   org.chowdsp.CHOWTapeModel: peak -10.5 dBFS
+ok   com.airwindows.consolidated: peak -12.8 dBFS
+ok   ch.toguaudioline.talreverb4: peak -11.5 dBFS
+ok   michaelwillis.dragonfly.hall: peak -9.0 dBFS
+ok   michaelwillis.dragonfly.plate: peak -11.2 dBFS
+ok   michaelwillis.dragonfly.room: peak -10.1 dBFS
+ok   michaelwillis.dragonfly.early: peak -9.0 dBFS
+# VST3 effect TAL-Togu Audio Line: TAL Reverb 4 Plugin
+ok   vst3:5653547265563474616C207265766572: peak -11.5 dBFS
+# VST3 instrument Digital Suburban: Dexed
+ok   vst3:ABCDEF019182FAEB4447534244657864: peak -17.6 dBFS
+# VST3 effect Surge Synth Team: Surge XT Effects
+ok   vst3:ABCDEF019182FAEB566D624153465854: peak -10.6 dBFS
+# VST3 instrument Surge Synth Team: Surge XT
+ok   vst3:ABCDEF019182FAEB566D624153675854: peak -6.7 dBFS
+# VST2 effect TAL-Togu Audio Line: TAL Reverb 4 Plugin
+ok   vst2:1919243828:TAL-Reverb-4: peak -11.5 dBFS
+# AU instrument Digital Suburban: Dexed
+ok   au:61756d754465786444475342: peak -17.6 dBFS
+# AU instrument Surge Synth Team: Surge XT
+ok   au:61756d7553675854566d6241: peak -7.8 dBFS
+# AU instrument Apple: DLSMusicDevice
+ok   au:61756d75646c73206170706c: peak -15.7 dBFS
+# AU effect Surge Synth Team: Surge XT Effects
+ok   au:6175667853465854566d6241: peak -10.6 dBFS
+# AU effect Apple: AUBandpass
+ok   au:61756678627061736170706c: peak -24.9 dBFS
+# AU effect Apple: AUDelay
+ok   au:6175667864656c796170706c: peak -12.3 dBFS
+# AU effect Apple: AUMatrixReverb
+ok   au:617566786d7265766170706c: peak -9.0 dBFS
+# AU effect TAL-Togu Audio Line: TAL Reverb 4 Plugin
+ok   au:6175667872655634544f4755: peak -11.5 dBFS
+dawthing 1 bpm 128.000 chan 9 sound 9
+chan 0 3 0 0 0 0.000 0.000 0 0 0.000 0 Master
+chan 1 0 0 1 1 -9.000 0.000 0 0 0.000 0 Kick
+clap 1 1 org.surge-synth-team.surge-xt-fx - -
+clap 1 1 vst3:5653547265563474616C207265766572 - -
+clap 1 1 vst2:1919243828:TAL-Reverb-4 - -
+clap 1 1 au:6175667864656c796170706c - -
+lane 1 1
+sound 1 1 0 0 0.0000 0.0000 0.0000 0.0000 100.0000 0.0000 0.0000 0.0000 47.0000 30.0000 42.0000 430.0000 40.0000 6.0000 Kick
+timeline 1 rate 128/15 next 120
+track 1 audio 0 0 0 0 Kick
+clip 6 1 audio 0 468750 0 708000 0 0 0.00 0.000 1 0 0 1 Kick
+objc[2662]: Class DGL_PuglWindow is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dc60) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/MacOS/DragonflyRoomReverb (0x101ef9c80). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWrapperView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dcb0) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/MacOS/DragonflyRoomReverb (0x101ef9cd0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWindowDelegate is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dd00) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/MacOS/DragonflyRoomReverb (0x101ef9d20). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglStubView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dd50) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/MacOS/DragonflyRoomReverb (0x101ef9d70). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglOpenGLView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dda0) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyRoomReverb.clap/Contents/MacOS/DragonflyRoomReverb (0x101ef9dc0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWindow is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dc60) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/MacOS/DragonflyEarlyReflections (0x1020a5c18). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWrapperView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dcb0) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/MacOS/DragonflyEarlyReflections (0x1020a5c68). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWindowDelegate is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dd00) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/MacOS/DragonflyEarlyReflections (0x1020a5cb8). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglStubView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dd50) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/MacOS/DragonflyEarlyReflections (0x1020a5d08). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglOpenGLView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dda0) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyEarlyReflections.clap/Contents/MacOS/DragonflyEarlyReflections (0x1020a5d58). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWindow is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dc60) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/MacOS/DragonflyHallReverb (0x104c91c70). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWrapperView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dcb0) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/MacOS/DragonflyHallReverb (0x104c91cc0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglWindowDelegate is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dd00) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/MacOS/DragonflyHallReverb (0x104c91d10). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglStubView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dd50) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/MacOS/DragonflyHallReverb (0x104c91d60). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+objc[2662]: Class DGL_PuglOpenGLView is implemented in both /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyPlateReverb.clap/Contents/MacOS/DragonflyPlateReverb (0x10236dda0) and /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.app/Contents/PlugIns/CLAP/DragonflyHallReverb.clap/Contents/MacOS/DragonflyHallReverb (0x104c91db0). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+src/clap/six-sines-clap-entry-impl.cpp:190 Initializing Six Sines 1.2.0.18ecb36 / v1.2.1
+/Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/ci-out/gui.wav: 2.47 s, peak -14.6 dBFS, delay compensation 0 frames
+app: still running 20 s in
+app: still running after input
+created: /Users/runner/work/-dawthing-mac-ci/-dawthing-mac-ci/dawthing.dmg
+-rw-r--r--@ 1 runner  staff  177462352 Dec 11 17:02 dawthing.dmg
+7f415b40abf687e0486c393da52b11cb648d0871f2e1082ecaf06eae96a0cc45  dawthing.dmg
+VERDICT: PASS: plugins heard in every format, window booted and took input, dmg made

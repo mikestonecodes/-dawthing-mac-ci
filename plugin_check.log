@@ -1,0 +1,41 @@
+ok   org.surge-synth-team.surge-xt: peak -7.5 dBFS
+ok   com.digital-suburban.dexed: peak -17.6 dBFS
+ok   org.surge-synth-team.OB-Xf: peak -18.0 dBFS
+ok   org.baconpaul.six-sines: peak -11.4 dBFS
+ok   com.thewavewarden.odin2: peak -7.1 dBFS
+ok   org.surge-synth-team.monique-monosynth: peak -4.1 dBFS
+ok   co.midilab.JC303: peak -10.2 dBFS
+ok   org.surge-synth-team.surge-xt-fx: peak -10.6 dBFS
+ok   org.chowdsp.CHOWTapeModel: peak -10.5 dBFS
+ok   com.airwindows.consolidated: peak -12.8 dBFS
+ok   ch.toguaudioline.talreverb4: peak -11.5 dBFS
+ok   michaelwillis.dragonfly.hall: peak -9.0 dBFS
+ok   michaelwillis.dragonfly.plate: peak -11.2 dBFS
+ok   michaelwillis.dragonfly.room: peak -10.1 dBFS
+ok   michaelwillis.dragonfly.early: peak -9.0 dBFS
+# VST3 effect TAL-Togu Audio Line: TAL Reverb 4 Plugin
+ok   vst3:5653547265563474616C207265766572: peak -11.5 dBFS
+# VST3 instrument Digital Suburban: Dexed
+ok   vst3:ABCDEF019182FAEB4447534244657864: peak -17.6 dBFS
+# VST3 effect Surge Synth Team: Surge XT Effects
+ok   vst3:ABCDEF019182FAEB566D624153465854: peak -10.6 dBFS
+# VST3 instrument Surge Synth Team: Surge XT
+ok   vst3:ABCDEF019182FAEB566D624153675854: peak -6.7 dBFS
+# VST2 effect TAL-Togu Audio Line: TAL Reverb 4 Plugin
+ok   vst2:1919243828:TAL-Reverb-4: peak -11.5 dBFS
+# AU instrument Digital Suburban: Dexed
+ok   au:61756d754465786444475342: peak -17.6 dBFS
+# AU instrument Surge Synth Team: Surge XT
+ok   au:61756d7553675854566d6241: peak -7.8 dBFS
+# AU instrument Apple: DLSMusicDevice
+ok   au:61756d75646c73206170706c: peak -15.7 dBFS
+# AU effect Surge Synth Team: Surge XT Effects
+ok   au:6175667853465854566d6241: peak -10.6 dBFS
+# AU effect Apple: AUBandpass
+ok   au:61756678627061736170706c: peak -24.9 dBFS
+# AU effect Apple: AUDelay
+ok   au:6175667864656c796170706c: peak -12.3 dBFS
+# AU effect Apple: AUMatrixReverb
+ok   au:617566786d7265766170706c: peak -9.0 dBFS
+# AU effect TAL-Togu Audio Line: TAL Reverb 4 Plugin
+ok   au:6175667872655634544f4755: peak -11.5 dBFS

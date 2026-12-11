@@ -1,0 +1,52 @@
+src/clap/six-sines-clap-entry-impl.cpp:190 Initializing Six Sines 1.2.0.18ecb36 / v1.2.1
+CLAP	effect	michaelwillis.dragonfly.plate	Michael Willis: Dragonfly Plate Reverb
+CLAP	effect	ch.toguaudioline.talreverb4	TAL-Togu Audio Line: TAL Reverb 4 Plugin
+CLAP	instrument	co.midilab.JC303	midilab: JC303
+CLAP	instrument	com.digital-suburban.dexed	Digital Suburban: Dexed
+CLAP	effect	michaelwillis.dragonfly.room	Michael Willis: Dragonfly Room Reverb
+CLAP	instrument	org.surge-synth-team.surge-xt	Surge Synth Team: Surge XT
+CLAP	effect	org.surge-synth-team.surge-xt-fx	Surge Synth Team: Surge XT Effects
+CLAP	effect	michaelwillis.dragonfly.early	Michael Willis: Dragonfly Early Reflections
+CLAP	instrument	com.thewavewarden.odin2	TheWaveWarden: Odin2
+CLAP	effect	com.airwindows.consolidated	Airwindows: Airwindows Consolidated
+CLAP	instrument	org.surge-synth-team.OB-Xf	Surge Synth Team: OB-Xf
+CLAP	instrument	org.surge-synth-team.monique-monosynth	Surge Synth Team: Monique
+CLAP	effect	michaelwillis.dragonfly.hall	Michael Willis and Rob vd Berg: Dragonfly Hall Reverb
+CLAP	instrument	org.baconpaul.six-sines	BaconPaul: Six Sines
+CLAP	instrument	org.baconpaul.six-sines.seven-outs	BaconPaul: Six Sines, Seven Outs
+CLAP	effect	org.chowdsp.CHOWTapeModel	chowdsp: CHOWTapeModel
+VST3	effect	vst3:5653547265563474616C207265766572	TAL-Togu Audio Line: TAL Reverb 4 Plugin
+VST3	instrument	vst3:ABCDEF019182FAEB4447534244657864	Digital Suburban: Dexed
+VST3	effect	vst3:ABCDEF019182FAEB566D624153465854	Surge Synth Team: Surge XT Effects
+VST3	instrument	vst3:ABCDEF019182FAEB566D624153675854	Surge Synth Team: Surge XT
+VST2	effect	vst2:1919243828:TAL-Reverb-4	TAL-Togu Audio Line: TAL Reverb 4 Plugin
+AU	instrument	au:61756d754465786444475342	Digital Suburban: Dexed
+AU	instrument	au:61756d7553675854566d6241	Surge Synth Team: Surge XT
+AU	instrument	au:61756d75646c73206170706c	Apple: DLSMusicDevice
+AU	instrument	au:61756d756d73796e6170706c	Apple: AUMIDISynth
+AU	instrument	au:61756d7573616d706170706c	Apple: AUSampler
+AU	effect	au:6175667853465854566d6241	Surge Synth Team: Surge XT Effects
+AU	effect	au:61756678627061736170706c	Apple: AUBandpass
+AU	effect	au:6175667864636d706170706c	Apple: AUDynamicsProcessor
+AU	effect	au:6175667864656c796170706c	Apple: AUDelay
+AU	effect	au:61756678646973746170706c	Apple: AUDistortion
+AU	effect	au:6175667866696c746170706c	Apple: AUFilter
+AU	effect	au:61756678677265716170706c	Apple: AUGraphicEQ
+AU	effect	au:61756678687061736170706c	Apple: AUHipass
+AU	effect	au:61756678687368666170706c	Apple: AUHighShelfFilter
+AU	effect	au:617566786c6d74726170706c	Apple: AUPeakLimiter
+AU	effect	au:617566786c7061736170706c	Apple: AULowpass
+AU	effect	au:617566786c7368666170706c	Apple: AULowShelfFilter
+AU	effect	au:617566786d636d706170706c	Apple: AUMultibandCompressor
+AU	effect	au:617566786d7265766170706c	Apple: AUMatrixReverb
+AU	effect	au:617566786e6265716170706c	Apple: AUNBandEQ
+AU	effect	au:617566786e736e646170706c	Apple: AUNetSend
+AU	effect	au:617566786e7574706170706c	Apple: AUNewPitch
+AU	effect	au:61756678706d65716170706c	Apple: AUParametricEQ
+AU	effect	au:61756678726161636170706c	Apple: AURoundTripAAC
+AU	effect	au:6175667872655634544f4755	TAL-Togu Audio Line: TAL Reverb 4 Plugin
+AU	effect	au:61756678726f67726170706c	Apple: AURogerBeep
+AU	effect	au:61756678727662326170706c	Apple: AUReverb2
+AU	effect	au:6175667873646c796170706c	Apple: AUSampleDelay
+AU	effect	au:61756678746d70746170706c	Apple: AUPitch
+AU	effect	au:61756678766f69736170706c	Apple: AUSoundIsolation

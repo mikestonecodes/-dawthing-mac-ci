@@ -1,0 +1,39 @@
+mac_formats: Dexed.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: Surge XT Effects.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: Surge XT.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: TAL-Reverb-4.vst3 -> /Users/runner/Library/Audio/Plug-Ins/VST3
+mac_formats: TAL-Reverb-4.vst -> /Users/runner/Library/Audio/Plug-Ins/VST
+mac_formats: Dexed.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+mac_formats: Surge XT Effects.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+mac_formats: Surge XT.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+mac_formats: TAL-Reverb-4.component -> /Users/runner/Library/Audio/Plug-Ins/Components
+aufx SFXT VmbA  -  Surge Synth Team: Surge XT Effects
+aufx bpas appl  -  Apple: AUBandpass
+aufx dcmp appl  -  Apple: AUDynamicsProcessor
+aufx dely appl  -  Apple: AUDelay
+aufx dist appl  -  Apple: AUDistortion
+aufx filt appl  -  Apple: AUFilter
+aufx greq appl  -  Apple: AUGraphicEQ
+aufx hpas appl  -  Apple: AUHipass
+aufx hshf appl  -  Apple: AUHighShelfFilter
+aufx lmtr appl  -  Apple: AUPeakLimiter
+aufx lpas appl  -  Apple: AULowpass
+aufx lshf appl  -  Apple: AULowShelfFilter
+aufx mcmp appl  -  Apple: AUMultibandCompressor
+aufx mrev appl  -  Apple: AUMatrixReverb
+aufx nbeq appl  -  Apple: AUNBandEQ
+aufx nsnd appl  -  Apple: AUNetSend
+aufx nutp appl  -  Apple: AUNewPitch
+aufx pmeq appl  -  Apple: AUParametricEQ
+aufx raac appl  -  Apple: AURoundTripAAC
+aufx reV4 TOGU  -  TAL-Togu Audio Line: TAL Reverb 4 Plugin
+aufx rogr appl  -  Apple: AURogerBeep
+aufx rvb2 appl  -  Apple: AUReverb2
+aufx sdly appl  -  Apple: AUSampleDelay
+aufx tmpt appl  -  Apple: AUPitch
+aufx vois appl  -  Apple: AUSoundIsolation
+aumu Dexd DGSB  -  Digital Suburban: Dexed     _                   _ 
+aumu SgXT VmbA  -  Surge Synth Team: Surge XT
+aumu dls  appl  -  Apple: DLSMusicDevice
+aumu msyn appl  -  Apple: AUMIDISynth
+aumu samp appl  -  Apple: AUSampler
